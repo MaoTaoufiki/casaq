@@ -1,0 +1,22 @@
+[project]
+name = "casaq"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.1.0",
+    "casabourse>=0.1.5",
+    "dagster>=1.12.15",
+    "dagster-components>=0.2.2",
+    "dagster-dg>=0.2.2",
+    "dagster-webserver>=1.12.15",
+    "minio>=7.2.20",
+    "pyspark==3.5.0",
+]
+
+[tool.dg.project]
+root_module = "casaq"
+
+[tool.dagster]
+module_name = "casaq.definitions"
