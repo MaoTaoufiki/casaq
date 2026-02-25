@@ -1,10 +1,8 @@
-# Python-generated files
+.venv/
+*.jar
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+*.pyc
+.tmp_dagster_home_*/
+spark-warehouse/
+.ivy2/
+casaq/jars/
