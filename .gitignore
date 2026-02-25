@@ -6,3 +6,4 @@ __pycache__/
 spark-warehouse/
 .ivy2/
 casaq/jars/
+.tmp_dagster_home_dm4tms4z
