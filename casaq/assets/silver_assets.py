@@ -44,7 +44,6 @@ _DDL = f"""
 def raw_to_silver(context: AssetExecutionContext):
     spark = create_spark_session("RawToSilver")
     try:
-        spark.sql(f"DROP TABLE IF EXISTS {SILVER_TABLE}")
         spark.sql(_DDL)
 
         df_raw = (
